@@ -1,5 +1,7 @@
 # AI engineering portfolio
 
+[![One-page overview](docs/one-pager.png)](docs/one-pager.png)
+
 Index of Raghu Ramaraju's public AI engineering work: a fictional Agentforce and MCP learning build, a deterministic eval gate, a tool-governance prototype, and full-stack TypeScript apps. Personal open-source projects only.
 
 - Website: [https://raghuramaraju.com](https://raghuramaraju.com)
