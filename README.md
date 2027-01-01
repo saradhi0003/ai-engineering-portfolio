@@ -1,32 +1,41 @@
 # AI engineering portfolio
 
-I'm Raghu Ramaraju. This repository is a set of short, high-level one-pagers on AI and software projects I build on my own time. The code for most of them lives in private repositories, so each page covers the problem, what the project does, the stack at a general level, and its honest status. It deliberately leaves out code, internal design, credentials, data and private infrastructure details.
+Index of Raghu Ramaraju's public AI engineering work: a fictional Agentforce and MCP learning build, a deterministic eval gate, a tool-governance prototype, and full-stack TypeScript apps. Personal open-source projects only.
 
-Day to day I work as a Salesforce architect with about ten years of experience (since October 2016). These projects are where I explore local-first AI, agent workflows, grounding and verification, and human oversight of AI systems. I build them with AI coding tools (Claude, Grok, Cursor) under written engineering rules, and I run my own agents locally.
+- Website: [https://raghuramaraju.com](https://raghuramaraju.com)
+- GitHub: [https://github.com/saradhi0003](https://github.com/saradhi0003)
 
-## Projects
-
-| Project | One-line summary |
-|---|---|
-| [View (వ్యూ): bilingual, multi-viewpoint news](projects/view-news-app.md) | Telugu and English news cards that show the range of viewpoints on a story, written by the assistant Ira, with local-first AI. |
-| [View: keeping AI-written news trustworthy](projects/view-trust-and-quality.md) | How claims are tied to sources, checked before publishing, and measured against reference stories. |
-| [View: a team of AI agents with human oversight](projects/view-multi-agent-workflow.md) | Specialised AI roles, shadow-mode rollout, and a person in the release loop. |
-| [Edge agent control plane](projects/edge-agent-control-plane.md) | A prototype governance layer for AI agents running on local hardware, with MCP support. |
-| [VMD: farm management for a dairy](projects/vmd-dairy-farm-app.md) | Owner and worker apps for a dairy, with invite-only accounts and a daily AI farm check. |
-| [RX (Recruiter X): AI-assisted recruiting CRM](projects/rx-recruiter-x.md) | A recruiting CRM with AI assistance, a multi-provider LLM layer and video calls with transcripts. |
+Python, TypeScript, and cloud work shown here is personal. Employer Python and AWS work was proof-of-concept only.
 
 ## Public repositories
 
-- [VMD](https://github.com/saradhi0003/VMD): dairy-farm management web app.
-- [RX](https://github.com/saradhi0003/RX): Recruiter X, an AI-assisted recruiting CRM.
+| Repo | Description | Demo |
+|---|---|---|
+| [view-agentic-adsales](https://github.com/saradhi0003/view-agentic-adsales) | Fictional ad-sales company on CPQ, Revenue Cloud, Data 360 and Agentforce, with a Python MCP server and guardrails in code. Personal learning build. | Demo: _placeholder_ |
+| [agent-eval-harness](https://github.com/saradhi0003/agent-eval-harness) | Pre-deploy evals: Data 360 lineage blast radius, adversarial/PII security checks, golden-trace regression gate. Deterministic Python eval and CI gate. | Demo: _placeholder_ |
+| [mcp-tool-gateway](https://github.com/saradhi0003/mcp-tool-gateway) | Python tool-governance prototype: policy tiers, PII redaction, saga idempotency and redacted JSONL traces. | Demo: _placeholder_ |
+| [RX](https://github.com/saradhi0003/RX) | AI-assisted recruiting CRM: React, Supabase Edge Functions, multi-provider LLM layer. | Demo: _placeholder_ |
+| [VMD](https://github.com/saradhi0003/VMD) | Dairy farm management: Next.js 15, Supabase row-level security, mobile apps. | Demo: _placeholder_ |
 
-## Themes across the projects
+## Repos being built
 
-- **Model proposes, code verifies.** Deterministic checks sit behind model output that matters.
-- **Local first, consent for anything else.** Local models by default; cloud use is opt-in and narrow.
-- **Shadow before live, off by default, human approval for anything irreversible.**
-- **Honest status.** Each page says what is built, what is a prototype and what is still a gap.
+These projects are in progress. Demo links will be filled in when each build is ready.
 
-## About these pages
+| Repo | Description | Demo |
+|---|---|---|
+| rules-first-agentforce | Rules First, Then Reasoning: an Agentforce agent answers discount and quote questions, and Flow or Apex makes every threshold decision. | Demo: _placeholder_ |
+| salesforce-mcp-oauth-evals | MCP server for Salesforce with OAuth and evals. | Demo: _placeholder_ |
+| agent-observability-dashboard | TypeScript/Next.js dashboard for agent run traces. | Demo: _placeholder_ |
+| slack-skill-vs-agent | Slack Bolt bot with a Claude skill; lookups stay on a skill path, and multi-step work escalates to an agent. | Demo: _placeholder_ |
+| revenue-pricing-rules-engine | CPQ / Revenue Cloud pricing demo. | Demo: _placeholder_ |
+| data360-ingestion-connector | Data 360 Ingestion API reference. | Demo: _placeholder_ |
 
-These are overviews, not design documents. They contain no metrics I could not verify, and they describe prototypes as prototypes. Internal architecture, prompts, rules, thresholds and deployment details are intentionally not published.
+## How to read this index
+
+- Each public repo is linked above. Open the repository for code, tests, and setup.
+- Demo cells stay as placeholders until a public demo URL is published for that project.
+- Prototypes are labelled as prototypes.
+
+## License
+
+[MIT](LICENSE)
